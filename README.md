@@ -1,5 +1,7 @@
 # sscc-label-builder
 
+[![ci](https://github.com/andrew-myers-collab/sscc-label-builder/actions/workflows/ci.yml/badge.svg)](https://github.com/andrew-myers-collab/sscc-label-builder/actions/workflows/ci.yml)
+
 ## Problem
 Logistic labels fail at the receiving dock when the SSCC check digit is wrong, a variable-length field has no FNC1 separator, or a date is not a real date. This tool reads a pallet label from a JSON file. It makes the SSCC-18 with its check digit, checks each application identifier (AI) value, encodes GS1-128 symbols (Code 128 subsets B and C with FNC1), and draws the label as SVG with a from block, a text block and a barcode block. It is a design and test aid. It is not a barcode verifier, and it does not claim that a label is GS1 compliant or scannable.
 
