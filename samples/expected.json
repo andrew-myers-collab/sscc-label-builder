@@ -1,0 +1,32 @@
+{
+  "pallet_ok": {
+    "findings": [],
+    "symbols": 2
+  },
+  "pallet_mixed": {
+    "findings": [
+      "LBL004",
+      "LBL010"
+    ],
+    "symbols": 2
+  },
+  "bad_check": {
+    "findings": [
+      "LBL001"
+    ],
+    "symbols": 1
+  },
+  "bad_date": {
+    "findings": [
+      "LBL005",
+      "LBL011"
+    ],
+    "symbols": 2
+  },
+  "long_data": {
+    "findings": [
+      "LBL010"
+    ],
+    "symbols": 3
+  }
+}

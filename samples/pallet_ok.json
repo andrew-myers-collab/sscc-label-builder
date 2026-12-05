@@ -1,0 +1,19 @@
+{
+  "size": "A6",
+  "x_dim_mm": 0.495,
+  "bar_height_mm": 32.0,
+  "from": [
+    "Example Shipper Ltd",
+    "1 Demo Road",
+    "Sampletown 00000"
+  ],
+  "sscc": {
+    "extension": "0",
+    "company_prefix": "9520000",
+    "serial": "000000001"
+  },
+  "ais": {
+    "02": "09520000000011",
+    "37": "48"
+  }
+}
